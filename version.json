@@ -1,6 +1,7 @@
+
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://github.com/techtanvir99/rajmistri-android/releases/download/v1.2/app-release.apk",
-  "releaseNotes": "রাজমিস্ত্রি v1.2: ক্যালকুলেটর উন্নয়ন, PDF রিপোর্ট ও 2D Drawing আরও উন্নত করা হয়েছে।"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "apkUrl": "https://github.com/techtanvir99/rajmistri-android/releases/download/v1.3/app-release.apk",
+  "releaseNotes": "রাজমিস্ত্রি v1.3: সরাসরি অ্যাপের ভেতর থেকে APK ডাউনলোড, ডাউনলোড প্রগ্রেস ও নিরাপদ ইনস্টলেশন ব্যবস্থা যুক্ত করা হয়েছে।"
 }
