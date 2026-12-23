@@ -1,9 +1,10 @@
 
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apkUrl": "https://github.com/techtanvir99/rajmistri-app/releases/download/v1.5/app-release.apk",
-  "releaseNotes": "রাজমিস্ত্রি v1.5: অ্যাপ আপডেট সিস্টেমের উন্নয়ন ও নির্ভরযোগ্যতা যাচাই।"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apkUrl": "https://github.com/techtanvir99/rajmistri-app/releases/download/v1.6/app-release.apk",
+  "releaseNotes": "রাজমিস্ত্রি v1.6: উন্নত আপডেট অভিজ্ঞতা, APK verification এবং নতুন Update UI।"
 }
+
 
 
